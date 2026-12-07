@@ -1,13 +1,16 @@
 {
-    "name": "Livegrid 64x64 installer",
-    "version": "2.4.1",
-    "builds": [
-      {
-        "chipFamily": "ESP32-S3",
-        "improv": false,
-        "parts": [
-          { "path": "firmware6464/merged-firmware.bin", "offset": 0 }
-        ]
-      }
-    ]
-  }
+  "name": "Livegrid 64x64 installer",
+  "version": "2.4.2",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "improv": false,
+      "parts": [
+        {
+          "path": "firmware6464/merged-firmware.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
